@@ -3,7 +3,7 @@
 ## PROPOSITO. ##
 Proporcionar una plataforma que facilite el acceso a información relevante,
 oportuna y de calidad (REPOsitorios digitales).
-B. Involucrar a los estudiantes acercándolosacercándose a las bibliotecas y siendo
+B. Involucrar a los estudiantes acercándolos a las bibliotecas y siendo
 partícipes del proceso de apropiación del conocimiento
 C. Revalorar y reorientar la labor de las bibliotecas en la era del internet y las
 redes sociales.
